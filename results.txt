@@ -1,0 +1,3 @@
+ARIMA MSE: 6395404116.183629
+Prophet MSE: 4174767702.9861336
+✅ Prophet performed better
